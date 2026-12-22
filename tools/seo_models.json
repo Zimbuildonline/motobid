@@ -1,0 +1,38 @@
+{
+ "datsun-go": {
+  "make": "Datsun",
+  "model": "Go"
+ },
+ "fiat-500": {
+  "make": "Fiat",
+  "model": "500"
+ },
+ "mahindra-kuv100": {
+  "make": "Mahindra",
+  "model": "KUV100"
+ },
+ "mazda-mazda2": {
+  "make": "Mazda",
+  "model": "Mazda2"
+ },
+ "renault-kiger": {
+  "make": "Renault",
+  "model": "Kiger"
+ },
+ "renault-kwid": {
+  "make": "Renault",
+  "model": "Kwid"
+ },
+ "renault-sandero": {
+  "make": "Renault",
+  "model": "Sandero"
+ },
+ "renault-triber": {
+  "make": "Renault",
+  "model": "Triber"
+ },
+ "suzuki-s-presso": {
+  "make": "Suzuki",
+  "model": "S-Presso"
+ }
+}
