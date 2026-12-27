@@ -7,6 +7,18 @@
   "make": "Fiat",
   "model": "500"
  },
+ "ford-figo": {
+  "make": "Ford",
+  "model": "Figo"
+ },
+ "honda-brio": {
+  "make": "Honda",
+  "model": "Brio"
+ },
+ "hyundai-grand": {
+  "make": "Hyundai",
+  "model": "Grand"
+ },
  "mahindra-kuv100": {
   "make": "Mahindra",
   "model": "KUV100"
@@ -14,6 +26,10 @@
  "mazda-mazda2": {
   "make": "Mazda",
   "model": "Mazda2"
+ },
+ "mazda-mazda3": {
+  "make": "Mazda",
+  "model": "Mazda3"
  },
  "renault-kiger": {
   "make": "Renault",
