@@ -31,6 +31,10 @@
   "make": "Mazda",
   "model": "Mazda3"
  },
+ "nissan-almera": {
+  "make": "Nissan",
+  "model": "Almera"
+ },
  "renault-kiger": {
   "make": "Renault",
   "model": "Kiger"
@@ -50,5 +54,13 @@
  "suzuki-s-presso": {
   "make": "Suzuki",
   "model": "S-Presso"
+ },
+ "volkswagen-polo": {
+  "make": "Volkswagen",
+  "model": "Polo"
+ },
+ "volkswagen-take": {
+  "make": "Volkswagen",
+  "model": "Take"
  }
 }
