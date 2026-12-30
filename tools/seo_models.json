@@ -1,11 +1,15 @@
 {
  "datsun-go": {
   "make": "Datsun",
-  "model": "Go"
+  "model": "GO"
  },
  "fiat-500": {
   "make": "Fiat",
   "model": "500"
+ },
+ "ford-ecosport": {
+  "make": "Ford",
+  "model": "EcoSport"
  },
  "ford-figo": {
   "make": "Ford",
@@ -35,6 +39,10 @@
   "make": "Nissan",
   "model": "Almera"
  },
+ "nissan-micra": {
+  "make": "Nissan",
+  "model": "Micra"
+ },
  "renault-kiger": {
   "make": "Renault",
   "model": "Kiger"
@@ -54,6 +62,10 @@
  "suzuki-s-presso": {
   "make": "Suzuki",
   "model": "S-Presso"
+ },
+ "toyota-etios": {
+  "make": "Toyota",
+  "model": "Etios"
  },
  "volkswagen-polo": {
   "make": "Volkswagen",
